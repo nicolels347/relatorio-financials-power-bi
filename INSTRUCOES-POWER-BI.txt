@@ -1,0 +1,11 @@
+INSTRUÇÕES PARA MONTAR NO POWER BI DESKTOP
+
+1. Importe Financial Sample.xlsx (Sheet1).
+2. Remova o espaço inicial do nome da coluna Sales, se necessário.
+3. Crie as medidas DAX informadas no README.
+4. Crie duas páginas: Painel Executivo e Análise Detalhada.
+5. Adicione botões de navegação: Ação > Navegação da página.
+6. Adicione segmentadores para Year, Country e Segment.
+7. Para alternar Vendas/Lucro, use indicadores (bookmarks) e o Painel de Seleção.
+8. Salve como Relatorio-Financials-Elaborado.pbix.
+9. Publique no Power BI Service e adicione o link ao README.
